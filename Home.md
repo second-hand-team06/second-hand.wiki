@@ -23,12 +23,7 @@ Ground Rules
 ![nginx](https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![Github Actions](https://img.shields.io/badge/Github%20Actions-2088FF?style=flat&logo=GithubActions&logoColor=white)
 ![AWS Codedeploy](https://img.shields.io/badge/AWS%20Codedeploy-yellowgreen?style=flat)
-### IOS
-<img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=Swift&logoColor=white"/>
 
-## 🗂️ 프로젝트 기록 
-[TEAM01 노션](https://rectangular-partridge-2f9.notion.site/Issue-Tracker-a0b0b21abab44202affc545d2abfaa76)  
-[wiki](https://github.com/issue-tracker-team-01/issue-tracker/wiki)
 
 ## 📜 그라운드 룰
 
