@@ -25,3 +25,57 @@ Ground Rules
 ## 🗂️ 프로젝트 기록 
 [TEAM01 노션](https://rectangular-partridge-2f9.notion.site/Issue-Tracker-a0b0b21abab44202affc545d2abfaa76)  
 [wiki](https://github.com/issue-tracker-team-01/issue-tracker/wiki)
+
+## 📜 그라운드 룰
+
+### 1. 출석은 9시 55분 기준으로
+
+- 지각시 지각비 1000원
+- 지각비는 회식 비용으로 사용 예정
+
+### 2.  스크럼 Rule
+
+- 10시 시작
+- 양식
+    - 어제 무엇(Task)를 했는가
+    - 오늘 무엇(Task)를 할 예정인가
+    - 문제점/ 이슈는 무엇인가
+    - 프리스타일 🙅‍♂️
+
+### 3. 브랜치룰
+
+- `main`
+- `dev` (main에서 git switch -c fe)
+    - `fe` (dev에서 git switch -c fe-feature/#1-project-init)
+    - `be`
+- `release-fe`
+- `release-be`
+
+
+#### Prefix
+
+- `fe`
+
+- `be`
+
+#### Infix
+
+- `feature/`
+
+- `refactor/`
+
+- `release/`
+
+#### Suffix
+
+#000(이슈 번호) + 기능 명
+
+### 예제
+
+`fe-feature/#1-project-init`
+
+
+### 4. 회고 시간
+
+금요일 오후 3시 ~ 오후 3시 30분
+
