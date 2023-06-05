@@ -1,8 +1,7 @@
-## 👥 Team Members
-
 
  <img src="https://github.com/second-hand-team06/second-hand/assets/115435784/adcf994c-cd7a-4e40-a9f0-b61fc6dc433d" width="600px" />
 
+## 👥 Team Members
 
  | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/61eef2ff-612f-4bf7-8b7a-eb18cc01da71" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/d658882c-ca90-49b7-b921-8d95a139f325" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/b77dcc42-989e-464f-bcc5-80bd62da2f07" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/3eba9049-9627-499b-a538-c9db0a818f02" width="100px" /> |
 | :---: | :---: | :---: | :---: |
