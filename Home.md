@@ -9,9 +9,6 @@
 | [다온(FE)](https://github.com/poco111) | [아켄(FE)](https://github.com/saseungg) | [버디(BE)](https://github.com/jaea-kim) | [루크(BE)](https://github.com/JeonHyoChang) |
 
           
-## 🎯 project Rule
-Ground Rules
-브랜치 전력과 커밋 컨벤션
 ## 🛠 Skills
 
 ### Front-End
