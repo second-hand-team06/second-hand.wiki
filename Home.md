@@ -5,7 +5,7 @@
 
  | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/61eef2ff-612f-4bf7-8b7a-eb18cc01da71" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/d658882c-ca90-49b7-b921-8d95a139f325" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/b77dcc42-989e-464f-bcc5-80bd62da2f07" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/3eba9049-9627-499b-a538-c9db0a818f02" width="100px" /> |
 | :---: | :---: | :---: | :---: |
-| [다온(FE)](https://github.com/poco111) | [아켄(FE)](https://github.com/saseungg) | [버디(BE)](https://github.com/jaea-kim) | [루크(BE)](https://github.com/JeonHyoChang) |
+| [다온(FE)](https://github.com/saseungg) | [아켄(FE)](https://github.com/yousooa) | [버디(BE)](https://github.com/birdieHyun) | [루크(BE)](https://github.com/acceptor-gyu) |
 
           
 ## 🛠 Skills
