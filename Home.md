@@ -1,19 +1,10 @@
-## 🔫 Issue Tracker
-- `Description` : 2023 코드스쿼드 마스터즈 프로젝트 - 이슈 트래커
-- `Since` : 2023.05.08 ~ 2023.06.02 (4주)
-
 ## 👥 Team Members
-| ![아켄](
-![image](https://github.com/second-hand-team06/second-hand/assets/115215178/1126aace-2f2e-4bba-9c02-6df8182102c2)
-) | ![다온](
-![image](https://github.com/second-hand-team06/second-hand/assets/115215178/6a24d763-abb2-4c6d-974b-ae9295449b60)
-) | ![버디](
-![image](https://github.com/second-hand-team06/second-hand/assets/115215178/31d52302-2659-4b9d-b74e-c4b1816dba04)
-) | ![루크](![image](https://github.com/second-hand-team06/second-hand/assets/115215178/d407b42a-127e-4f0a-aff3-614fe84d3f45)) |
-| :-----------------------------------------------------------: | :------------------------------------------------------------: | :----------------------------------------------------------------: | :-----------------------------------------------------------: |
-|        [**로이(BE)**](https://github.com/lvalentine6)         |           [**이린(BE)**](https://github.com/new-pow)           |         [**사랑대디(FE)**](https://github.com/sarangdaddy)         |        [**스눕(FE)**](https://github.com/realsnoopso)         |
 
+ | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/61eef2ff-612f-4bf7-8b7a-eb18cc01da71" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/d658882c-ca90-49b7-b921-8d95a139f325" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/b77dcc42-989e-464f-bcc5-80bd62da2f07" width="100px" /> | <img src="https://github.com/second-hand-team06/second-hand/assets/115215178/3eba9049-9627-499b-a538-c9db0a818f02" width="100px" /> |
+| :---: | :---: | :---: | :---: |
+| [다온(FE)](https://github.com/poco111) | [아켄(FE)](https://github.com/saseungg) | [버디(BE)](https://github.com/jaea-kim) | [루크(BE)](https://github.com/JeonHyoChang) |
 
+          
 ## 🎯 project Rule
 Ground Rules
 브랜치 전력과 커밋 컨벤션
